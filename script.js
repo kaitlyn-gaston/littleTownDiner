@@ -20,7 +20,7 @@ lenis.on("scroll", ScrollTrigger.update);
 
 const CONFIG = {
     color: "#f8f4e9",
-    spread: 0.20,
+    spread: 0.17,
     speed: 1.0,
 };
 
